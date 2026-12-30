@@ -1,8 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
-import { contact, site } from '../data/site';
+import { contact, showWorkshops, site } from '../data/site';
 
-const reasons = ['פגישת ייעוץ', 'סדנת בשמים', 'סדנת גאדג\'טים למטבח', 'שאלה כללית'];
+const reasons = [
+  'פגישת ייעוץ',
+  ...(showWorkshops ? ['סדנת בשמים', 'סדנת גאדג\'טים למטבח'] : []),
+  'שאלה כללית',
+];
 const formEnabled = Boolean(contact.web3formsKey);
 const redirectUrl = new URL('/thank-you/', site.url).href;
 ---

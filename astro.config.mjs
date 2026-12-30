@@ -30,5 +30,7 @@ export default defineConfig({
     '/category/oils/': '/store/oils/',
     '/flora/levander/': '/flora/lavender/',
     '/checkout/': '/store/',
+    // workshops are hidden for now (see showWorkshops in src/data/site.ts)
+    '/workshops/': '/',
   },
 });

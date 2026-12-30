@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import ProductCard from '../components/ProductCard.astro';
 import WorkshopCard from '../components/WorkshopCard.astro';
-import { promo } from '../data/site';
+import { promo, showWorkshops } from '../data/site';
 
 const products = await getCollection('products');
 const latest = products
@@ -86,16 +86,18 @@ const workshops = (await getCollection('workshops')).sort(
     </p>
   </section>
 
-  <section class="section container">
-    <div class="section-head">
-      <h2 class="h-section">סדנאות טיפוליות</h2>
-    </div>
-    <div class="home-workshops">
-      {workshops.map((workshop) => (
-        <WorkshopCard workshop={workshop} variant="compact" />
-      ))}
-    </div>
-  </section>
+  {showWorkshops && (
+    <section class="section container">
+      <div class="section-head">
+        <h2 class="h-section">סדנאות טיפוליות</h2>
+      </div>
+      <div class="home-workshops">
+        {workshops.map((workshop) => (
+          <WorkshopCard workshop={workshop} variant="compact" />
+        ))}
+      </div>
+    </section>
+  )}
 </Base>
 
 <style>

@@ -36,12 +36,20 @@ export const contact = {
   web3formsKey: import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '',
 };
 
+/**
+ * Workshops are hidden for now. To bring them back: set this to true, rename
+ * src/pages/_workshops.astro to workshops.astro and remove the /workshops/
+ * redirect in astro.config.mjs.
+ */
+export const showWorkshops = false;
+const workshopsLinks = showWorkshops ? [{ label: 'סדנאות', href: '/workshops/' }] : [];
+
 export const nav = [
   { label: 'על הקליניקה', href: '/the-clinic/' },
   { label: 'מגדיר צמחים', href: '/flora-index/' },
   { label: 'מאמרים', href: '/articles/' },
   { label: 'חנות', href: '/store/' },
-  { label: 'סדנאות', href: '/workshops/' },
+  ...workshopsLinks,
   { label: 'צרו קשר', href: '/contact/' },
 ];
 
@@ -75,7 +83,7 @@ export const footer = {
     { label: 'מאמרים', href: '/articles/' },
     { label: 'על הקליניקה', href: '/the-clinic/' },
     { label: 'חנות', href: '/store/' },
-    { label: 'סדנאות', href: '/workshops/' },
+    ...workshopsLinks,
     { label: 'צרו קשר', href: '/contact/' },
     { label: 'מדיניות פרטיות', href: '/privacy/' },
   ],
