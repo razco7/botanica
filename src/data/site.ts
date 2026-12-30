@@ -17,16 +17,12 @@ export const site = {
   year: new Date().getFullYear(),
   // Google Analytics 4 Measurement ID (G-XXXXXXXXXX). Set PUBLIC_GA_ID.
   gaId: import.meta.env.PUBLIC_GA_ID ?? '',
-  // Approx coords for אפיקי מים 1, חדרה — used in LocalBusiness structured data.
-  // TODO: fine-tune from Google Maps if needed.
-  geo: { lat: 32.4408, lng: 34.9196 },
 };
 
 export const contact = {
   phoneDisplay: '052-8717501',
   phoneHref: '+972528717501',
-  address: 'אפיקי מים 1, חדרה',
-  mapsUrl: 'https://www.google.com/maps/search/?api=1&query=אפיקי+מים+1+חדרה',
+  address: 'עין הים, חדרה',
   hours: 'א׳–ה׳ 9:00–15:00',
   instagram: 'https://www.instagram.com/pazit_harnoy_cohen/',
   facebook: 'https://www.facebook.com/profile.php?id=61585424797847',

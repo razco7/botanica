@@ -262,7 +262,7 @@ function init(el: HTMLElement) {
       items,
       '',
       `סה״כ ששולם: ${money(t.total)}`,
-      `אופן מסירה: ${fulfilment} (אפיקי מים 1, חדרה)`,
+      `אופן מסירה: ${fulfilment} (עין הים, חדרה)`,
       '',
       'חשוב: יש לתאם מועד איסוף מראש —',
       'טלפון 052-8717501 או hello@botanicanature.com (ציינו את מספר ההזמנה).',
